@@ -49,6 +49,25 @@ Différences de comportement de 27.1, chacune contrôlée à l'identique sur la 
   « PAMI-2027 » (étiquette seulement). Les sous-fichiers (`mini-ampli-2025`, …) et les
   exports (`.glb`, `.3mf`, `.step`) gardent leur nom 2025 : ce sont les exports d'origine.
 
+## Évolutions 2027
+
+### Carter rehaussé à 150 mm (+67 mm)
+
+- `Pad055` 89 → 156 mm : carter de 83 → 150 mm (z −23 → 127). Tout ce qui est accroché à
+  la face du haut suit seul : baie électronique et consoles d'angle de la carte (`Pad056`),
+  support de crête, logements des yeux, encoches du haut.
+- Ouvertures cotées en absolu remontées de +67 : fenêtre capteur avant (`Sketch141`,
+  Pocket073), les deux fenêtres des capteurs du support sous la carte (`Sketch144`,
+  Pocket076) et le trou de vis du diffuseur (`Sketch170`, Pocket090).
+- Restent en place : passages de roues, trous des axes servo (Pocket074/075), fixations
+  motorisation (Pocket070/071), accès batterie (Pocket092).
+- Pièces remontées de +67 (placement) : carte `PCB-MainBoard-PAMI` (avec support capteur
+  et BAU), capot transparent, crête, yeux, diffuseur, cales et NewSpacer, tirette et son
+  guide. Entretoises, vis et écrous accrochés au carter ont suivi seuls.
+- Le carter n'a pas de plancher : sous la carte, l'espace reste ouvert jusqu'à la
+  motorisation.
+- Hauteur hors tout du robot : ~172 mm du sol (crête).
+
 ## Résultat de la vérification
 
 | Fichier | Objets | Invalides | Esquisses identiques |
