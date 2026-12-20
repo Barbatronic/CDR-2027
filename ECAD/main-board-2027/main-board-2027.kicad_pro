@@ -81,56 +81,7 @@
           "width": 0.3
         }
       ],
-      "drc_exclusions": [
-        [
-          "drill_out_of_range|141118000|101356000|77e24a8c-7c3b-46ad-9e6c-dd17425745b7|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|141118000|99956000|d1e871c7-f397-4375-b12b-dc39a0820e9b|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|141818000|100656000|62399960-4037-4731-a5f0-90f07137dead|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|141818000|102056000|555bc9b4-2ebb-42b5-a703-54026dd6f2b1|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|141818000|99256000|831fe4b3-bda5-4a84-b415-b17d44757020|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|142518000|101356000|366ef4a4-3bf6-4e75-bd75-f445023889fb|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|142518000|99956000|afc6d872-2d33-4c82-92a2-b11adf999318|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|143218000|100656000|aceb3c7f-9b1e-4cee-b859-913bc725c084|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|143218000|102056000|eb12308c-6d03-4e7a-8f20-712948660190|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|143218000|99256000|8a631390-c202-4473-acda-847acef1609f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|143918000|101356000|9485db4f-483c-4bd1-bede-4cf8463c6547|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "drill_out_of_range|143918000|99956000|677a0f42-0edd-443c-b3e6-7f6955fd0e3f|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -214,8 +165,8 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.2,
+        "min_via_diameter": 0.7,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -571,6 +522,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -610,7 +562,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.7,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -618,8 +570,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -763,7 +715,7 @@
         "uuid": "14b9d827-5cca-4cc8-bcaa-ddaab9d56d65"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR81,R29",
     "variants": []
   },
   "sheets": [
